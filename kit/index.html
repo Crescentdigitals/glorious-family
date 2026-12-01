@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Glorious Family Website Kit</title>
+<link rel="icon" href="../img/logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1b2a5e;--red:#d61f2c;--blue:#1f63c6;--ice:#eef3ff;--mut:#4c587d;--line:#dbe3f7}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:#0d1636;font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0;color:var(--navy)}
+.demo{background:var(--red);color:#fff;text-align:center;font-size:14px;padding:8px 16px}
+.demo b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.band{padding:clamp(36px,5vw,64px) max(5vw,16px)}
+.wrap{max-width:1140px;margin:0 auto}
+.top{background:linear-gradient(120deg,var(--navy),var(--blue));color:#fff}
+.top .wrap{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.top img{width:110px;height:110px;border-radius:50%;background:#fff;object-fit:contain;padding:10px;flex:none}
+.top h1{color:#fff;font-size:clamp(30px,4vw,44px)}
+.top p{margin:8px 0 0;opacity:.92;max-width:46em}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--red);color:#fff}
+.btn.alt{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.adg{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.adg video{width:100%;aspect-ratio:9/16;border-radius:22px;background:#000;box-shadow:0 24px 50px #1b2a5e33}
+.adg p,.lead{color:var(--mut)}
+.posts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:24px}
+.post{border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.post img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.post div{padding:16px 18px;display:grid;gap:10px}
+.post textarea{width:100%;font:15px/1.5 Inter,system-ui,sans-serif;border:1.5px solid var(--line);border-radius:12px;padding:10px;resize:vertical;min-height:120px;color:#0d1636}
+.post .acts{display:flex;flex-wrap:wrap;gap:10px}
+.post button,.post a.dl{font:700 14px Inter,system-ui,sans-serif;border-radius:999px;padding:10px 16px;cursor:pointer;border:2px solid var(--navy);background:#fff;color:var(--navy);text-decoration:none}
+.post a.dl{background:var(--navy);color:#fff}
+.price{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.price img{width:100%;border-radius:20px;box-shadow:0 24px 50px #1b2a5e2a}
+.soft{background:var(--ice)}
+footer{background:#0b1230;color:#cfd7f3;font-size:14px;text-align:center;padding:24px 16px}
+.ended{text-align:center;padding:80px 20px}
+@media(max-width:760px){.adg,.price{grid-template-columns:minmax(0,1fr)}.adg video{max-width:340px;margin:0 auto}.posts{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="demo">Your free preview from Crescent Digitals · expires in <b id="cd">--</b></div>
+<main id="kit">
+<section class="band top"><div class="wrap">
+  <img src="../img/logo.jpg" alt="GCIM logo">
+  <div><h1>Your website kit, Pastor</h1>
+  <p>Everything we prepared for Glorious Church International Ministries: your new website, a ready-to-post video ad and four Facebook posts made from your own photos and services.</p>
+  <div class="row"><a class="btn" href="../">Open your website</a><a class="btn alt" style="background:#fff" href="#price">See the offer</a></div></div>
+</div></section>
+
+<section class="band"><div class="wrap adg">
+  <video src="gcim-ad-video.mp4" poster="ad-poster.jpg" controls playsinline preload="metadata"></video>
+  <div><h2>Your 24-second video ad</h2>
+  <p>Made from your own services: the Word, worship, prayer and the Glorious Family. It ends with your website, WhatsApp number and address. This is the kind of video we run as a Facebook ad, so people in Douala who have never heard of the church see it and visit.</p>
+  <div class="row"><a class="btn" href="gcim-ad-video.mp4" download>Download the video</a></div></div>
+</div></section>
+
+<section class="band soft"><div class="wrap">
+  <h2>4 Facebook posts, ready to share</h2>
+  <p class="lead">Each post comes with its caption. Download the picture, copy the text and post.</p>
+  <div class="posts" id="posts"></div>
+</div></section>
+
+<section class="band" id="price"><div class="wrap price">
+  <img src="gcim-price-card.jpg" alt="Crescent Digitals Christmas offer for Glorious Family">
+  <div><h2>Keep this website for the Glorious Family</h2>
+  <p class="lead">This preview stays online for 2 weeks. Choose a plan to keep it and to start bringing new people to Chapelle Bonadibong with Facebook ads from the day it goes live.</p>
+  <div class="row"><a class="btn" href="https://wa.me/237683869472?text=Hello%20Crescent%20Digitals%2C%20I%20would%20like%20to%20keep%20the%20Glorious%20Family%20website">Talk to Crescent Digitals on WhatsApp</a></div>
+  <p style="color:var(--mut);font-size:15px">WhatsApp: +237 683 869 472</p></div>
+</div></section>
+</main>
+<div class="ended" id="ended" hidden><h2>This preview has ended</h2><p class="lead">Website and kit designed by Crescent Digitals.</p></div>
+<footer>Prepared by Crescent Digitals</footer>
+<script>
+{
+const P=[
+["gcim-post-1-website-live.jpg","Our new website is live! 🎉\nWatch our messages, send your prayer requests and plan your visit to Chapelle Bonadibong, all in one place.\n\nNotre site web est en ligne ! Regardez nos messages, envoyez vos demandes de prière et planifiez votre visite.\n\n👉 glorious-family.pages.dev"],
+["gcim-post-2-be-connected.jpg","Be connected, and all will be well. 🙏\nThis is the church of God, and distance is not a barrier.\n\nRestez connectés, et tout ira bien.\n\n📍 Chapelle Bonadibong, Douala\n📞 WhatsApp +237 699 42 62 20"],
+["gcim-post-3-prayer.jpg","Do you need prayer? The Glorious Family will stand with you. 🙏\nSend your request on WhatsApp: +237 699 42 62 20\nor on our website: glorious-family.pages.dev\n\nBesoin de prière ? Envoyez votre demande, nous prions avec vous."],
+["gcim-post-4-watch-online.jpg","Missed a service? Watch our messages online. ▶️\nThe Word, worship, prayer and more from the Glorious Family.\n\nRegardez nos messages en ligne.\n\n👉 glorious-family.pages.dev"]];
+document.getElementById("posts").innerHTML=P.map((p,i)=>`<div class="post"><img src="${p[0]}" alt="Facebook post ${i+1}" loading="lazy"><div><textarea id="c${i}" aria-label="Caption ${i+1}"></textarea><div class="acts"><a class="dl" href="${p[0]}" download>Download picture</a><button type="button" data-i="${i}">Copy caption</button></div></div></div>`).join("");
+P.forEach((p,i)=>document.getElementById("c"+i).value=p[1]);
+document.getElementById("posts").addEventListener("click",async e=>{const b=e.target.closest("button[data-i]");if(!b)return;const t=document.getElementById("c"+b.dataset.i);try{await navigator.clipboard.writeText(t.value);b.textContent="Copied ✓"}catch(err){t.select();b.textContent="Selected, press copy"}setTimeout(()=>b.textContent="Copy caption",2000)});
+const END=new Date("2026-12-15T23:59:59+01:00").getTime();
+const tick=()=>{const d=END-Date.now();if(d<=0){document.getElementById("kit").hidden=true;document.getElementById("ended").hidden=false;document.querySelector(".demo").textContent="This preview has ended.";return}document.getElementById("cd").textContent=`${Math.floor(d/864e5)}d ${Math.floor(d%864e5/36e5)}h ${Math.floor(d%36e5/6e4)}m ${Math.floor(d%6e4/1e3)}s`};
+tick();setInterval(tick,1000);
+}
+</script>
+</body>
+</html>
